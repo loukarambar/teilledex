@@ -1,7 +1,7 @@
 import { isMuted, onMute } from './sfx.js';
 // Musiques : une seule piste à la fois, en boucle, avec fondu enchaîné.
 const TRACKS = {
-  home: 'Home music.mp3',
+  home: 'assets/music/pixel-quest.mp3', // « Pixel Quest » : musique d'exploration
   fight: 'fight music.mp3',
   intro: 'assets/music/bouteille-en-l-air.mp3', // « Bouteille en l'air » : musique de l'introduction
 };

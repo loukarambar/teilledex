@@ -6,7 +6,7 @@ const OUT = 'dist';
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT);
 const copy = (p) => cpSync(p, `${OUT}/${p}`, { recursive: true });
-for (const p of ['index.html', 'src', 'build', 'assets', 'Home music.mp3', 'fight music.mp3']) copy(p);
+for (const p of ['index.html', 'src', 'build', 'assets', 'fight music.mp3']) copy(p);
 for (const f of readdirSync('.')) if (f.endsWith('.json') && !/^(package|tsconfig)/.test(f)) copy(f);
 copy('node_modules/zustand/esm');
 copy('node_modules/three/build/three.module.js');
