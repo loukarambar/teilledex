@@ -1,0 +1,711 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "bottles": [
+    {
+      "id": "B01",
+      "name": "Jône",
+      "family": "Pastis",
+      "profileId": "sucre_anis",
+      "zoneId": "terroir_gascon",
+      "rarityId": "legendaire",
+      "talent": {
+        "name": "Effet Louche",
+        "effect": "Trouble le verre quand il subit une attaque à base d'eau ou de glace : esquive +1 cran."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "captureRates": {
+        "panier": 0.02,
+        "super_caddie": 0.03,
+        "hyper_caddie": 0.04,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "attackIds": [
+        "B01-A1",
+        "B01-A2",
+        "B01-A3",
+        "B01-A4"
+      ],
+      "description": "Le pastis légendaire des Landes, 4 évolutions possibles."
+    },
+    {
+      "id": "B02",
+      "name": "Rhum Damoiseau",
+      "family": "Rhum",
+      "profileId": "sec_frappe",
+      "zoneId": "distillerie",
+      "rarityId": "commune",
+      "talent": {
+        "name": "Chaleur Tropicale",
+        "effect": "Immunisé contre Cerveau Gelé ; +15 % de puissance sur les attaques aux agrumes."
+      },
+      "stats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spd": 60
+      },
+      "captureRates": {
+        "panier": 0.6,
+        "super_caddie": 0.9,
+        "hyper_caddie": 1.0,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "attackIds": [
+        "B02-A1",
+        "B02-A2",
+        "B02-A3",
+        "B02-A4"
+      ],
+      "description": "Base fraîche et festive."
+    },
+    {
+      "id": "B03",
+      "name": "Rhum Trois Rivières",
+      "family": "Rhum",
+      "profileId": "sec_frappe",
+      "zoneId": "distillerie",
+      "rarityId": "peu_commune",
+      "talent": {
+        "name": "Fût de Chêne",
+        "effect": "Dégâts reçus -25 % face au profil Terroir & Raisin."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "captureRates": {
+        "panier": 0.4,
+        "super_caddie": 0.6,
+        "hyper_caddie": 0.8,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C08",
+        "C09"
+      ],
+      "attackIds": [
+        "B03-A1",
+        "B03-A2",
+        "B03-A3",
+        "B03-A4"
+      ],
+      "description": "Plus vieux, plus rond."
+    },
+    {
+      "id": "B04",
+      "name": "Tequila Clase Azul",
+      "family": "Agave",
+      "profileId": "sec_frappe",
+      "zoneId": "bar",
+      "rarityId": "peu_commune",
+      "talent": {
+        "name": "Céramique Peinte",
+        "effect": "Défense augmentée tant que son Volume est au-dessus de 50 %."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "captureRates": {
+        "panier": 0.4,
+        "super_caddie": 0.6,
+        "hyper_caddie": 0.8,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "attackIds": [
+        "B04-A1",
+        "B04-A2",
+        "B04-A3",
+        "B04-A4"
+      ],
+      "description": "Imprévisible, adore le citron vert."
+    },
+    {
+      "id": "B05",
+      "name": "Vodka Poliakov",
+      "family": "Eau-de-vie",
+      "profileId": "sec_frappe",
+      "zoneId": "supermarche",
+      "rarityId": "commune",
+      "talent": {
+        "name": "Fonds de Placard",
+        "effect": "Bonus de réussite au Shaker et lors d'une fusion avec Kahlúa."
+      },
+      "stats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spd": 60
+      },
+      "captureRates": {
+        "panier": 0.6,
+        "super_caddie": 0.9,
+        "hyper_caddie": 1.0,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C13",
+        "C14"
+      ],
+      "attackIds": [
+        "B05-A1",
+        "B05-A2",
+        "B05-A3",
+        "B05-A4"
+      ],
+      "description": "Neutre, se mélange avec tout."
+    },
+    {
+      "id": "B06",
+      "name": "Gin Bombay",
+      "family": "Eau-de-vie",
+      "profileId": "sec_frappe",
+      "zoneId": "bar",
+      "rarityId": "peu_commune",
+      "talent": {
+        "name": "Alambic Saphir",
+        "effect": "Immunité totale à Gueule de Bois."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "captureRates": {
+        "panier": 0.4,
+        "super_caddie": 0.6,
+        "hyper_caddie": 0.8,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C15",
+        "C16"
+      ],
+      "attackIds": [
+        "B06-A1",
+        "B06-A2",
+        "B06-A3",
+        "B06-A4"
+      ],
+      "description": "Botanique et élégant."
+    },
+    {
+      "id": "B07",
+      "name": "Bourbon",
+      "family": "Whisky",
+      "profileId": "fut_tourbe",
+      "zoneId": "bar",
+      "rarityId": "rare",
+      "talent": {
+        "name": "Maïs Caramélisé",
+        "effect": "Chaque attaque physique subie : Glaçon (DEF) +1 cran."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "captureRates": {
+        "panier": 0.2,
+        "super_caddie": 0.3,
+        "hyper_caddie": 0.4,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C17",
+        "C18"
+      ],
+      "attackIds": [
+        "B07-A1",
+        "B07-A2",
+        "B07-A3",
+        "B07-A4"
+      ],
+      "description": "Whisky américain, notes vanillées."
+    },
+    {
+      "id": "B08",
+      "name": "Whisky écossais",
+      "family": "Whisky",
+      "profileId": "fut_tourbe",
+      "zoneId": "distillerie",
+      "rarityId": "rare",
+      "talent": {
+        "name": "Brouillard de Tourbe",
+        "effect": "À son entrée en jeu, divise par deux la précision des attaques adverses."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "captureRates": {
+        "panier": 0.2,
+        "super_caddie": 0.3,
+        "hyper_caddie": 0.4,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C19",
+        "C20"
+      ],
+      "attackIds": [
+        "B08-A1",
+        "B08-A2",
+        "B08-A3",
+        "B08-A4"
+      ],
+      "description": "Tourbé, caractère fort."
+    },
+    {
+      "id": "B09",
+      "name": "Cognac Louis XIII",
+      "family": "Brandy",
+      "profileId": "fut_tourbe",
+      "zoneId": "cave_a_vin",
+      "rarityId": "legendaire",
+      "talent": {
+        "name": "Noblesse Charentaise",
+        "effect": "Au premier tour, Degré (ATQ) adverse -2 crans."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "captureRates": {
+        "panier": 0.02,
+        "super_caddie": 0.03,
+        "hyper_caddie": 0.04,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C21"
+      ],
+      "attackIds": [
+        "B09-A1",
+        "B09-A2",
+        "B09-A3",
+        "B09-A4"
+      ],
+      "description": "Noble et rare, se cache bien."
+    },
+    {
+      "id": "B10",
+      "name": "Armagnac Darroze",
+      "family": "Brandy",
+      "profileId": "fut_tourbe",
+      "zoneId": "terroir_gascon",
+      "rarityId": "epique",
+      "talent": {
+        "name": "Sang Gascon",
+        "effect": "Si son Volume passe sous 1/3, puissance de toutes ses attaques ×1,5."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "captureRates": {
+        "panier": 0.08,
+        "super_caddie": 0.12,
+        "hyper_caddie": 0.16,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C22",
+        "C23"
+      ],
+      "attackIds": [
+        "B10-A1",
+        "B10-A2",
+        "B10-A3",
+        "B10-A4"
+      ],
+      "description": "Le cousin gascon du Cognac."
+    },
+    {
+      "id": "B11",
+      "name": "Ruinart",
+      "family": "Vin effervescent",
+      "profileId": "bulles_soif",
+      "zoneId": "cave_a_vin",
+      "rarityId": "rare",
+      "talent": {
+        "name": "Bouchon Sauteur",
+        "effect": "Service (VIT) doublé au premier tour : frappe ou fuit avant tout le monde."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "captureRates": {
+        "panier": 0.2,
+        "super_caddie": 0.3,
+        "hyper_caddie": 0.4,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C24",
+        "C25"
+      ],
+      "attackIds": [
+        "B11-A1",
+        "B11-A2",
+        "B11-A3",
+        "B11-A4"
+      ],
+      "description": "Pétille, fuit facilement."
+    },
+    {
+      "id": "B12",
+      "name": "Vin blanc Tariquet",
+      "family": "Vin",
+      "profileId": "terroir_raisin",
+      "zoneId": "cave_a_vin",
+      "rarityId": "commune",
+      "talent": {
+        "name": "Douceur Trompeuse",
+        "effect": "Tout attaquant au contact a 30 % de chances de subir Langue Pâteuse."
+      },
+      "stats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spd": 60
+      },
+      "captureRates": {
+        "panier": 0.6,
+        "super_caddie": 0.9,
+        "hyper_caddie": 1.0,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C26",
+        "C27"
+      ],
+      "attackIds": [
+        "B12-A1",
+        "B12-A2",
+        "B12-A3",
+        "B12-A4"
+      ],
+      "description": "Frais et facile à attraper."
+    },
+    {
+      "id": "B13",
+      "name": "Vin rouge Bourgogne",
+      "family": "Vin",
+      "profileId": "terroir_raisin",
+      "zoneId": "cave_a_vin",
+      "rarityId": "commune",
+      "talent": {
+        "name": "Tache Indélébile",
+        "effect": "Si mis K.O., réduit de moitié le Glaçon et le Service de l'attaquant (permanent)."
+      },
+      "stats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spd": 60
+      },
+      "captureRates": {
+        "panier": 0.6,
+        "super_caddie": 0.9,
+        "hyper_caddie": 1.0,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C28",
+        "C29"
+      ],
+      "attackIds": [
+        "B13-A1",
+        "B13-A2",
+        "B13-A3",
+        "B13-A4"
+      ],
+      "description": "Très répandu."
+    },
+    {
+      "id": "B14",
+      "name": "Prosecco Riccadonna",
+      "family": "Vin effervescent",
+      "profileId": "bulles_soif",
+      "zoneId": "supermarche",
+      "rarityId": "peu_commune",
+      "talent": {
+        "name": "Complexe d'Infériorité",
+        "effect": "+20 % de dégâts contre les bouteilles Rare, Épique ou Légendaire."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "captureRates": {
+        "panier": 0.4,
+        "super_caddie": 0.6,
+        "hyper_caddie": 0.8,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C30"
+      ],
+      "attackIds": [
+        "B14-A1",
+        "B14-A2",
+        "B14-A3",
+        "B14-A4"
+      ],
+      "description": "Bulles italiennes."
+    },
+    {
+      "id": "B15",
+      "name": "Heineken",
+      "family": "Bière",
+      "profileId": "bulles_soif",
+      "zoneId": "supermarche",
+      "rarityId": "commune",
+      "talent": {
+        "name": "Pack de 6",
+        "effect": "Survit avec 1 PV à un coup fatal si son Volume était plein."
+      },
+      "stats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spd": 60
+      },
+      "captureRates": {
+        "panier": 0.6,
+        "super_caddie": 0.9,
+        "hyper_caddie": 1.0,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C31",
+        "C32",
+        "C33"
+      ],
+      "attackIds": [
+        "B15-A1",
+        "B15-A2",
+        "B15-A3",
+        "B15-A4"
+      ],
+      "description": "La plus courante de toutes."
+    },
+    {
+      "id": "B16",
+      "name": "Cachaça Leblon",
+      "family": "Eau-de-vie",
+      "profileId": "sec_frappe",
+      "zoneId": "bar",
+      "rarityId": "rare",
+      "talent": {
+        "name": "Fièvre de Rio",
+        "effect": "Immunisée aux baisses de Service ; esquive +20 % quand ses PV sont dans le rouge."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "captureRates": {
+        "panier": 0.2,
+        "super_caddie": 0.3,
+        "hyper_caddie": 0.4,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C34"
+      ],
+      "attackIds": [
+        "B16-A1",
+        "B16-A2",
+        "B16-A3",
+        "B16-A4"
+      ],
+      "description": "Rhum brésilien de canne."
+    },
+    {
+      "id": "B17",
+      "name": "Kahlúa",
+      "family": "Liqueur",
+      "profileId": "sucre_anis",
+      "zoneId": "bar",
+      "rarityId": "peu_commune",
+      "talent": {
+        "name": "Nuit Blanche",
+        "effect": "Toute l'équipe est immunisée contre Coma Digestif."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "captureRates": {
+        "panier": 0.4,
+        "super_caddie": 0.6,
+        "hyper_caddie": 0.8,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C35",
+        "C36"
+      ],
+      "attackIds": [
+        "B17-A1",
+        "B17-A2",
+        "B17-A3",
+        "B17-A4"
+      ],
+      "description": "Ne fait rien seule, puissante à deux."
+    },
+    {
+      "id": "B18",
+      "name": "Get 27",
+      "family": "Liqueur",
+      "profileId": "sucre_anis",
+      "zoneId": "bar",
+      "rarityId": "peu_commune",
+      "talent": {
+        "name": "Haleine Glaciale",
+        "effect": "Tout attaquant au contact a 30 % de chances de subir Cerveau Gelé."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "captureRates": {
+        "panier": 0.4,
+        "super_caddie": 0.6,
+        "hyper_caddie": 0.8,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C37",
+        "C38"
+      ],
+      "attackIds": [
+        "B18-A1",
+        "B18-A2",
+        "B18-A3",
+        "B18-A4"
+      ],
+      "description": "Avec un glaçon ou pétillant."
+    },
+    {
+      "id": "B19",
+      "name": "Floc de Gascogne",
+      "family": "Vin de liqueur",
+      "profileId": "terroir_raisin",
+      "zoneId": "terroir_gascon",
+      "rarityId": "rare",
+      "talent": {
+        "name": "Fierté du Sud-Ouest",
+        "effect": "+15 % à toutes ses stats si un Armagnac ou le Jône est dans l'équipe."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "captureRates": {
+        "panier": 0.2,
+        "super_caddie": 0.3,
+        "hyper_caddie": 0.4,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C39",
+        "C40"
+      ],
+      "attackIds": [
+        "B19-A1",
+        "B19-A2",
+        "B19-A3",
+        "B19-A4"
+      ],
+      "description": "Apéritif gascon, rare hors de sa zone."
+    },
+    {
+      "id": "B20",
+      "name": "Cidre Loïc Raison",
+      "family": "Cidre",
+      "profileId": "bulles_soif",
+      "zoneId": "supermarche",
+      "rarityId": "commune",
+      "talent": {
+        "name": "Bouchon de Liège",
+        "effect": "Immunisé contre les coups critiques."
+      },
+      "stats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spd": 60
+      },
+      "captureRates": {
+        "panier": 0.6,
+        "super_caddie": 0.9,
+        "hyper_caddie": 1.0,
+        "chariot_dore": 1.0
+      },
+      "evolutionIds": [
+        "C41",
+        "C42"
+      ],
+      "attackIds": [
+        "B20-A1",
+        "B20-A2",
+        "B20-A3",
+        "B20-A4"
+      ],
+      "description": "Pétillant et fruité."
+    }
+  ]
+}

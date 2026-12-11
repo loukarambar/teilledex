@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "npcs": [
+    {
+      "id": "professeur_alambic",
+      "name": "Professeur Alambic",
+      "role": "Mentor",
+      "location": {
+        "zoneId": null,
+        "name": "Bourg-la-Soif"
+      },
+      "team": [],
+      "gives": {
+        "items": [
+          {
+            "itemId": "panier",
+            "qty": 5
+          },
+          {
+            "itemId": "shaker_base",
+            "qty": 1
+          }
+        ],
+        "features": [
+          "teilledex"
+        ],
+        "starterChoice": [
+          "B15",
+          "B02",
+          "B13"
+        ]
+      },
+      "badgeId": null,
+      "notes": "Trop tremblant pour secouer lui-même.",
+      "status": "complete"
+    },
+    {
+      "id": "kevin_sans_glacon",
+      "name": "Kévin Sans-Glaçon",
+      "role": "Rival",
+      "location": {
+        "zoneId": null,
+        "name": "Partout (premier duel sur le parking)"
+      },
+      "team": [],
+      "finalTeam": [
+        "C21",
+        "C23",
+        "C40"
+      ],
+      "starterCounter": {
+        "B15": "B13",
+        "B02": "B15",
+        "B13": "B02"
+      },
+      "starterCounterNote": "Prend le starter qui contre le tien. Si tu prends le Vin rouge (B13), aucun starter ne le contre : il prend le Rhum Damoiseau (B02, neutre).",
+      "gives": null,
+      "badgeId": null,
+      "notes": "Affronté en dernier après le Conseil des 4 Grammes.",
+      "status": "incomplete"
+    },
+    {
+      "id": "chantal_caisse_rapide",
+      "name": "Chantal de la Caisse Rapide",
+      "role": "Champion Zone 1",
+      "location": {
+        "zoneId": "supermarche",
+        "name": "Supermarché"
+      },
+      "team": [
+        "C41"
+      ],
+      "gives": {
+        "items": [
+          {
+            "itemId": "super_caddie",
+            "qty": 1
+          }
+        ],
+        "features": []
+      },
+      "badgeId": "Ticket de Caisse",
+      "notes": "Son cocktail Kir Normand (C41) est à écrire.",
+      "status": "incomplete"
+    },
+    {
+      "id": "sommelier_edouard",
+      "name": "Sommelier Édouard",
+      "role": "Champion Zone 2",
+      "location": {
+        "zoneId": "cave_a_vin",
+        "name": "Cave à vin"
+      },
+      "team": [
+        "C24"
+      ],
+      "gives": {
+        "items": [
+          {
+            "itemId": "shaker_inox",
+            "qty": 1
+          }
+        ],
+        "features": []
+      },
+      "badgeId": "Tire-Bouchon",
+      "notes": null,
+      "status": "complete"
+    },
+    {
+      "id": "dede_barman",
+      "name": "Dédé, le Barman",
+      "role": "Champion Zone 3",
+      "location": {
+        "zoneId": "bar",
+        "name": "Bar"
+      },
+      "team": [],
+      "gives": {
+        "items": [
+          {
+            "itemId": "hyper_caddie",
+            "qty": 1
+          }
+        ],
+        "features": [
+          "fusion_two_bottles"
+        ]
+      },
+      "badgeId": "Sous-Bock",
+      "notes": "Équipe à définir.",
+      "status": "incomplete"
+    },
+    {
+      "id": "gourou_camomille",
+      "name": "Gourou Camomille",
+      "role": "Chef de la Team Tisane / champion Zone 4",
+      "location": {
+        "zoneId": "distillerie",
+        "name": "Distillerie"
+      },
+      "team": [],
+      "gives": {
+        "items": [
+          {
+            "itemId": "shaker_barman",
+            "qty": 1
+          },
+          {
+            "itemId": "chariot_dore",
+            "qty": 1
+          }
+        ],
+        "features": []
+      },
+      "badgeId": "Alambic",
+      "notes": "Veut remplacer l'alcool par de l'eau tiède et du kéfir de courgette. Équipe à définir.",
+      "status": "incomplete"
+    },
+    {
+      "id": "champion_zone_5",
+      "name": null,
+      "role": "Champion Zone 5",
+      "location": {
+        "zoneId": "terroir_gascon",
+        "name": "Terroir Gascon"
+      },
+      "team": [],
+      "gives": null,
+      "badgeId": "Béret d'Or",
+      "notes": "Nom, équipe et récompense à définir.",
+      "status": "tbd"
+    },
+    {
+      "id": "sbires_team_tisane",
+      "name": "Sbires de la Team Tisane",
+      "role": "Ennemis récurrents",
+      "location": {
+        "zoneId": null,
+        "name": "Toutes zones"
+      },
+      "team": [],
+      "gives": null,
+      "badgeId": null,
+      "notes": "Sabotent les tireuses, confisquent citron vert, grenadine, angostura. Équipes à définir.",
+      "status": "incomplete"
+    },
+    {
+      "id": "conseil_4_grammes_1",
+      "name": null,
+      "role": "Conseil des 4 Grammes",
+      "location": null,
+      "team": [],
+      "gives": null,
+      "badgeId": null,
+      "notes": "Membre à définir.",
+      "status": "tbd"
+    },
+    {
+      "id": "conseil_4_grammes_2",
+      "name": null,
+      "role": "Conseil des 4 Grammes",
+      "location": null,
+      "team": [],
+      "gives": null,
+      "badgeId": null,
+      "notes": "Membre à définir.",
+      "status": "tbd"
+    },
+    {
+      "id": "conseil_4_grammes_3",
+      "name": null,
+      "role": "Conseil des 4 Grammes",
+      "location": null,
+      "team": [],
+      "gives": null,
+      "badgeId": null,
+      "notes": "Membre à définir.",
+      "status": "tbd"
+    },
+    {
+      "id": "conseil_4_grammes_4",
+      "name": null,
+      "role": "Conseil des 4 Grammes",
+      "location": null,
+      "team": [],
+      "gives": null,
+      "badgeId": null,
+      "notes": "Membre à définir.",
+      "status": "tbd"
+    }
+  ]
+}

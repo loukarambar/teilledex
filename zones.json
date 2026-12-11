@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "zones": [
+    {
+      "id": "supermarche",
+      "order": 1,
+      "name": "Supermarché",
+      "badge": "Ticket de Caisse",
+      "ambiance": "Rayons discount",
+      "bottleIds": [
+        "B05",
+        "B14",
+        "B15",
+        "B20"
+      ],
+      "wildBossBottleId": null,
+      "championId": "chantal_caisse_rapide",
+      "championCocktailId": "C41",
+      "reward": {
+        "items": [
+          "super_caddie"
+        ],
+        "features": []
+      }
+    },
+    {
+      "id": "cave_a_vin",
+      "order": 2,
+      "name": "Cave à vin",
+      "badge": "Tire-Bouchon",
+      "ambiance": "Donjon humide éclairé à la bougie",
+      "bottleIds": [
+        "B09",
+        "B11",
+        "B12",
+        "B13"
+      ],
+      "wildBossBottleId": null,
+      "championId": "sommelier_edouard",
+      "championCocktailId": "C24",
+      "reward": {
+        "items": [
+          "shaker_inox"
+        ],
+        "features": []
+      }
+    },
+    {
+      "id": "bar",
+      "order": 3,
+      "name": "Bar",
+      "badge": "Sous-Bock",
+      "ambiance": "Bar de nuit, sol collant",
+      "bottleIds": [
+        "B04",
+        "B06",
+        "B07",
+        "B16",
+        "B17",
+        "B18"
+      ],
+      "wildBossBottleId": null,
+      "championId": "dede_barman",
+      "championCocktailId": null,
+      "reward": {
+        "items": [
+          "hyper_caddie"
+        ],
+        "features": [
+          "fusion_two_bottles"
+        ]
+      }
+    },
+    {
+      "id": "distillerie",
+      "order": 4,
+      "name": "Distillerie",
+      "badge": "Alambic",
+      "ambiance": "Usine occupée par la Team Tisane",
+      "bottleIds": [
+        "B02",
+        "B03",
+        "B08"
+      ],
+      "wildBossBottleId": null,
+      "championId": "gourou_camomille",
+      "championCocktailId": null,
+      "reward": {
+        "items": [
+          "shaker_barman",
+          "chariot_dore"
+        ],
+        "features": []
+      }
+    },
+    {
+      "id": "terroir_gascon",
+      "order": 5,
+      "name": "Terroir Gascon",
+      "badge": "Béret d'Or",
+      "ambiance": "Lande sauvage, bandas, peña secrète (boss sauvage : Jône)",
+      "bottleIds": [
+        "B01",
+        "B10",
+        "B19"
+      ],
+      "wildBossBottleId": "B01",
+      "championId": "champion_zone_5",
+      "championCocktailId": null,
+      "reward": null
+    }
+  ]
+}

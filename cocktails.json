@@ -1,0 +1,1634 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "cocktails": [
+    {
+      "id": "C01",
+      "name": "Jône Servi",
+      "baseBottleId": "B01",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "eau"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B01",
+      "rarityId": "legendaire",
+      "profileId": "sucre_anis",
+      "roles": [],
+      "talent": {
+        "name": "Dilution Maîtrisée",
+        "effect": "Attaque Eau/Glace reçue : Glaçon +15 % (ne déclenche plus l'esquive d'Effet Louche)."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C01-A1",
+        "C01-A2",
+        "C01-A3",
+        "C01-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C02",
+      "name": "Mauresque",
+      "baseBottleId": "B01",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "sirop_d_orgeat"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B01",
+      "rarityId": "legendaire",
+      "profileId": "sucre_anis",
+      "roles": [],
+      "talent": {
+        "name": "Douceur Traîtresse",
+        "effect": "Première attaque de chaque adversaire : -20 % de dégâts (1 fois par adversaire)."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C02-A1",
+        "C02-A2",
+        "C02-A3",
+        "C02-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C03",
+      "name": "Perroquet",
+      "baseBottleId": "B01",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "sirop_de_menthe"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B01",
+      "rarityId": "legendaire",
+      "profileId": "sucre_anis",
+      "roles": [
+        "Contrôle"
+      ],
+      "talent": {
+        "name": "Haleine de Volière",
+        "effect": "Attaquant au contact : 25 % Cerveau Gelé ; immunisé aux baisses de Service."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C03-A1",
+        "C03-A2",
+        "C03-A3",
+        "C03-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C04",
+      "name": "Tomate",
+      "baseBottleId": "B01",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "grenadine"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B01",
+      "rarityId": "legendaire",
+      "profileId": "sucre_anis",
+      "roles": [
+        "Risque",
+        "Fin de combat"
+      ],
+      "talent": {
+        "name": "Rouge de Honte",
+        "effect": "Sous 50 % de Volume : attaques de frappe +25 % de puissance."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C04-A1",
+        "C04-A2",
+        "C04-A3",
+        "C04-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C05",
+      "name": "Mojito",
+      "baseBottleId": "B02",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "menthe",
+        "citron_vert",
+        "sucre",
+        "eau_gazeuse"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B02",
+      "rarityId": "peu_commune",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Polyvalent"
+      ],
+      "talent": {
+        "name": "Fraîcheur des Caraïbes",
+        "effect": "Immunisé Cerveau Gelé ; +15 % aux attaques agrumes ; attaque Eau reçue : +5 % de Volume."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C05-A1",
+        "C05-A2",
+        "C05-A3",
+        "C05-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C06",
+      "name": "Mojito Royal",
+      "baseBottleId": "B02",
+      "fusionBottleId": "B11",
+      "ingredientIds": [],
+      "stage": 2,
+      "evolvesFromId": "C05",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [],
+      "talent": {
+        "name": "Couronne Pétillante",
+        "effect": "Entrée en combat : Service +20 % pendant 2 tours (perdu sous 50 % de Volume)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C06-A1",
+        "C06-A2",
+        "C06-A3",
+        "C06-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C07",
+      "name": "Piña Colada",
+      "baseBottleId": "B02",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "lait_de_coco",
+        "jus_d_ananas"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B02",
+      "rarityId": "peu_commune",
+      "profileId": "sec_frappe",
+      "roles": [],
+      "talent": {
+        "name": "Parasol des Tropiques",
+        "effect": "-20 % de dégâts reçus de Fût & Tourbe ; immunisé Cerveau Gelé."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C07-A1",
+        "C07-A2",
+        "C07-A3",
+        "C07-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C08",
+      "name": "Ti' Punch",
+      "baseBottleId": "B03",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "citron_vert",
+        "sucre_de_canne"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B03",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [],
+      "talent": {
+        "name": "Chacun sa Mort",
+        "effect": "Sous 50 % de Volume : Degré +25 % ; immunisé aux baisses de Degré."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C08-A1",
+        "C08-A2",
+        "C08-A3",
+        "C08-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C09",
+      "name": "Planteur",
+      "baseBottleId": "B03",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "jus_de_fruits",
+        "grenadine"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B03",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [],
+      "talent": {
+        "name": "Punch de Groupe",
+        "effect": "Entrée en combat : soigne 10 % du Volume des alliés (1 fois par combat)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C09-A1",
+        "C09-A2",
+        "C09-A3",
+        "C09-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C10",
+      "name": "Margarita",
+      "baseBottleId": "B04",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "citron_vert",
+        "triple_sec"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B04",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [],
+      "talent": {
+        "name": "Bord Salé",
+        "effect": "Attaque physique reçue : 25 % de réduire le Service adverse de 20 %."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C10-A1",
+        "C10-A2",
+        "C10-A3",
+        "C10-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C11",
+      "name": "Paloma",
+      "baseBottleId": "B04",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "jus_de_pamplemousse",
+        "soda"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B04",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Contrôle",
+        "Punition"
+      ],
+      "talent": {
+        "name": "Amertume Pétillante",
+        "effect": "Attaque de statut ou buff adverse : +1 Charge d'Amertume (max 3, +5 % de précision chacune ; à 3, prochaine attaque +20 %)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C11-A1",
+        "C11-A2",
+        "C11-A3",
+        "C11-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C12",
+      "name": "Tequila Sunrise",
+      "baseBottleId": "B04",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "jus_d_orange",
+        "grenadine"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B04",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Montée en puissance"
+      ],
+      "talent": {
+        "name": "Lever de Soleil",
+        "effect": "Début de tour : Degré +5 % (max +20 %), perdu si retirée du terrain."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C12-A1",
+        "C12-A2",
+        "C12-A3",
+        "C12-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C13",
+      "name": "Moscow Mule",
+      "baseBottleId": "B05",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "ginger_beer",
+        "citron_vert"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B05",
+      "rarityId": "peu_commune",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Vitesse",
+        "Perturbation"
+      ],
+      "talent": {
+        "name": "Mug en Cuivre",
+        "effect": "Première attaque directe reçue -25 %, puis Service +15 % 1 tour (1 fois par combat)."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C13-A1",
+        "C13-A2",
+        "C13-A3",
+        "C13-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C14",
+      "name": "Cosmopolitan",
+      "baseBottleId": "B05",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "jus_de_cranberry",
+        "triple_sec",
+        "citron"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B05",
+      "rarityId": "peu_commune",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Polyvalent",
+        "Manipulation"
+      ],
+      "talent": {
+        "name": "Soirée VIP",
+        "effect": "Quand un adversaire augmente une stat : précision +10 % 2 tours (cumul ×2)."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C14-A1",
+        "C14-A2",
+        "C14-A3",
+        "C14-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C15",
+      "name": "Gin Tonic",
+      "baseBottleId": "B06",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "tonic"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B06",
+      "rarityId": "rare",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Précision",
+        "Technique"
+      ],
+      "talent": {
+        "name": "Botanique de Précision",
+        "effect": "+10 % de critique (+20 % au-dessus de 75 % de Volume, 0 sous 25 %)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C15-A1",
+        "C15-A2",
+        "C15-A3",
+        "C15-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C16",
+      "name": "French 75",
+      "baseBottleId": "B06",
+      "fusionBottleId": "B11",
+      "ingredientIds": [
+        "citron",
+        "sucre"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B06",
+      "rarityId": "epique",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Vitesse",
+        "Attaque spéciale"
+      ],
+      "talent": {
+        "name": "Champagne Supersonique",
+        "effect": "Service +20 % pendant les 2 premiers tours."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C16-A1",
+        "C16-A2",
+        "C16-A3",
+        "C16-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C17",
+      "name": "Old Fashioned",
+      "baseBottleId": "B07",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "sucre",
+        "angostura"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B07",
+      "rarityId": "epique",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Puissance",
+        "Critiques"
+      ],
+      "talent": {
+        "name": "À l'Ancienne",
+        "effect": "+20 % de résistance aux baisses de Degré."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C17-A1",
+        "C17-A2",
+        "C17-A3",
+        "C17-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C18",
+      "name": "Whisky Sour",
+      "baseBottleId": "B07",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "citron",
+        "sucre",
+        "blanc_d_oeuf"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B07",
+      "rarityId": "epique",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Équilibre",
+        "Affaiblissement"
+      ],
+      "talent": {
+        "name": "Équilibre Acide",
+        "effect": "Subit un statut : +5 % de Volume (1 fois tous les 3 tours)."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C18-A1",
+        "C18-A2",
+        "C18-A3",
+        "C18-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C19",
+      "name": "Rob Roy",
+      "baseBottleId": "B08",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "vermouth_rouge",
+        "angostura"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B08",
+      "rarityId": "epique",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Contrôle",
+        "Défense"
+      ],
+      "talent": {
+        "name": "Sang Écossais",
+        "effect": "Au-dessus de 50 % de Volume : Glaçon +15 %."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C19-A1",
+        "C19-A2",
+        "C19-A3",
+        "C19-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C20",
+      "name": "Penicillin",
+      "baseBottleId": "B08",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "sirop_miel_gingembre",
+        "citron"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B08",
+      "rarityId": "epique",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Soin",
+        "Altérations"
+      ],
+      "talent": {
+        "name": "Remède de Grand-Mère",
+        "effect": "Entrée en combat : +10 % de Volume (1 fois par combat)."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C20-A1",
+        "C20-A2",
+        "C20-A3",
+        "C20-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C21",
+      "name": "Sidecar",
+      "baseBottleId": "B09",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "triple_sec",
+        "citron"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B09",
+      "rarityId": "legendaire",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Riposte",
+        "Précision"
+      ],
+      "talent": {
+        "name": "Chauffeur de Luxe",
+        "effect": "Première attaque physique subie : sa prochaine attaque +20 %."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C21-A1",
+        "C21-A2",
+        "C21-A3",
+        "C21-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C22",
+      "name": "Armagnac Tonic",
+      "baseBottleId": "B10",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "tonic",
+        "zeste_d_orange"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B10",
+      "rarityId": "legendaire",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Défense",
+        "Contre-attaque"
+      ],
+      "talent": {
+        "name": "Le Gascon ne Plie Pas",
+        "effect": "Sous 50 % de Volume : Glaçon +25 % (1 fois par combat)."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C22-A1",
+        "C22-A2",
+        "C22-A3",
+        "C22-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C23",
+      "name": "Armagnac Mule",
+      "baseBottleId": "B10",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "ginger_ale",
+        "citron"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B10",
+      "rarityId": "legendaire",
+      "profileId": "fut_tourbe",
+      "roles": [
+        "Mobilité",
+        "Perturbation"
+      ],
+      "talent": {
+        "name": "Bourricot de Compétition",
+        "effect": "Met un adversaire K.O. : Service +20 % 2 tours."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C23-A1",
+        "C23-A2",
+        "C23-A3",
+        "C23-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C24",
+      "name": "Kir Royal",
+      "baseBottleId": "B11",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "creme_de_cassis"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B11",
+      "rarityId": "epique",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Protection",
+        "Attaque spéciale"
+      ],
+      "talent": {
+        "name": "Noblesse Oblige",
+        "effect": "Première attaque spéciale reçue -30 %."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C24-A1",
+        "C24-A2",
+        "C24-A3",
+        "C24-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C25",
+      "name": "Mimosa",
+      "baseBottleId": "B11",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "jus_d_orange"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B11",
+      "rarityId": "epique",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Soutien",
+        "Régénération"
+      ],
+      "talent": {
+        "name": "Brunch Éternel",
+        "effect": "+5 % de Volume en fin de tour pendant les 3 premiers tours."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C25-A1",
+        "C25-A2",
+        "C25-A3",
+        "C25-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C26",
+      "name": "Kir",
+      "baseBottleId": "B12",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "creme_de_cassis"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B12",
+      "rarityId": "peu_commune",
+      "profileId": "terroir_raisin",
+      "roles": [
+        "Altération",
+        "Drain"
+      ],
+      "talent": {
+        "name": "Cassis Camouflage",
+        "effect": "Première attaque qui le cible : 20 % de rater (1 fois tous les 3 tours)."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C26-A1",
+        "C26-A2",
+        "C26-A3",
+        "C26-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C27",
+      "name": "Vin Blanc Limé",
+      "baseBottleId": "B12",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "eau_gazeuse"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B12",
+      "rarityId": "peu_commune",
+      "profileId": "terroir_raisin",
+      "roles": [
+        "Esquive",
+        "Mobilité"
+      ],
+      "talent": {
+        "name": "Dilution Express",
+        "effect": "Attaque subie : 15 % de chances de Service +20 % 1 tour."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C27-A1",
+        "C27-A2",
+        "C27-A3",
+        "C27-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C28",
+      "name": "Sangria",
+      "baseBottleId": "B13",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "fruits",
+        "jus_d_orange",
+        "sucre"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B13",
+      "rarityId": "peu_commune",
+      "profileId": "terroir_raisin",
+      "roles": [
+        "Multi-coups",
+        "Adaptation"
+      ],
+      "talent": {
+        "name": "Saladier Ambulant",
+        "effect": "Début de combat : +5 % de Volume par allié (max 15 %)."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C28-A1",
+        "C28-A2",
+        "C28-A3",
+        "C28-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C29",
+      "name": "Kalimotxo",
+      "baseBottleId": "B13",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "cola"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B13",
+      "rarityId": "peu_commune",
+      "profileId": "terroir_raisin",
+      "roles": [
+        "Risque",
+        "Contre-attaque"
+      ],
+      "talent": {
+        "name": "Mélange douteux",
+        "effect": "Subit une attaque super efficace : Degré +20 % 1 tour (1 fois tous les 3 tours)."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C29-A1",
+        "C29-A2",
+        "C29-A3",
+        "C29-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C30",
+      "name": "Spritz",
+      "baseBottleId": "B14",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "aperitif_a_l_orange",
+        "eau_gazeuse"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B14",
+      "rarityId": "rare",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Esquive",
+        "Contrôle de terrain"
+      ],
+      "talent": {
+        "name": "Terrasse ensoleillée",
+        "effect": "Premier tour : la première attaque adverse a 30 % de rater."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C30-A1",
+        "C30-A2",
+        "C30-A3",
+        "C30-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C31",
+      "name": "Panaché",
+      "baseBottleId": "B15",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "limonade"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B15",
+      "rarityId": "peu_commune",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Accumulation",
+        "Vitesse"
+      ],
+      "talent": {
+        "name": "Pression Contrôlée",
+        "effect": "Chaque tour sans attaque offensive : Degré +10 % (max 30 %), perdu à la prochaine attaque."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C31-A1",
+        "C31-A2",
+        "C31-A3",
+        "C31-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C32",
+      "name": "Monaco",
+      "baseBottleId": "B15",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "grenadine"
+      ],
+      "stage": 2,
+      "evolvesFromId": "C31",
+      "rarityId": "rare",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Polyvalence",
+        "Rythme"
+      ],
+      "talent": {
+        "name": "Rouge et Blanc",
+        "effect": "Attaque de soutien utilisée : Glaçon +10 % 2 tours (cumul ×2)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C32-A1",
+        "C32-A2",
+        "C32-A3",
+        "C32-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C33",
+      "name": "Bière-Amer",
+      "baseBottleId": "B15",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "amer"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B15",
+      "rarityId": "peu_commune",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Punition",
+        "Contre-attaque"
+      ],
+      "talent": {
+        "name": "Amertume Défensive",
+        "effect": "Attaque directe reçue : renvoie 5 % des dégâts (1 fois par tour)."
+      },
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [
+        "C33-A1",
+        "C33-A2",
+        "C33-A3",
+        "C33-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C34",
+      "name": "Caïpirinha",
+      "baseBottleId": "B16",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "citron_vert",
+        "sucre"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B16",
+      "rarityId": "epique",
+      "profileId": "sec_frappe",
+      "roles": [
+        "Combos",
+        "Physique"
+      ],
+      "talent": {
+        "name": "Pilon de Compétition",
+        "effect": "Attaque réussie : Degré +5 % (max 20 %), perdu en cas d'échec."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C34-A1",
+        "C34-A2",
+        "C34-A3",
+        "C34-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C35",
+      "name": "White Russian",
+      "baseBottleId": "B17",
+      "fusionBottleId": "B05",
+      "ingredientIds": [
+        "creme"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B17",
+      "rarityId": "rare",
+      "profileId": "sucre_anis",
+      "roles": [
+        "Protection",
+        "Rythme"
+      ],
+      "talent": {
+        "name": "Le Dude",
+        "effect": "25 % de chances d'ignorer un statut."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C35-A1",
+        "C35-A2",
+        "C35-A3",
+        "C35-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C36",
+      "name": "Espresso Martini",
+      "baseBottleId": "B17",
+      "fusionBottleId": "B05",
+      "ingredientIds": [
+        "espresso"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B17",
+      "rarityId": "rare",
+      "profileId": "sucre_anis",
+      "roles": [
+        "Accélération",
+        "Critiques"
+      ],
+      "talent": {
+        "name": "Nuit Blanche",
+        "effect": "Attaque réussie : Service +5 % (max 20 %), perdu en cas d'échec."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C36-A1",
+        "C36-A2",
+        "C36-A3",
+        "C36-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C37",
+      "name": "Get Glace",
+      "baseBottleId": "B18",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "glace_pilee"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B18",
+      "rarityId": "epique",
+      "profileId": "sucre_anis",
+      "roles": [
+        "Terrain",
+        "Contrôle"
+      ],
+      "talent": {
+        "name": "Congélateur de Comptoir",
+        "effect": "Entrée en combat : terrain glissant 3 tours (attaques physiques adverses : 20 % de rater)."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C37-A1",
+        "C37-A2",
+        "C37-A3",
+        "C37-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C38",
+      "name": "Get Pe'",
+      "baseBottleId": "B18",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "eau_gazeuse"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B18",
+      "rarityId": "rare",
+      "profileId": "sucre_anis",
+      "roles": [
+        "Énergie",
+        "Purification"
+      ],
+      "talent": {
+        "name": "Menthe Pétillante",
+        "effect": "Attaque spéciale subie : +5 % de Volume (1 fois par tour)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C38-A1",
+        "C38-A2",
+        "C38-A3",
+        "C38-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C39",
+      "name": "Floc Tonic",
+      "baseBottleId": "B19",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "tonic"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B19",
+      "rarityId": "epique",
+      "profileId": "terroir_raisin",
+      "roles": [
+        "Synergie",
+        "Affaiblissement"
+      ],
+      "talent": {
+        "name": "Fierté Gasconne",
+        "effect": "Armagnac ou Jône dans l'équipe : toutes les stats +10 % (non cumulable)."
+      },
+      "stats": {
+        "hp": 150,
+        "atk": 110,
+        "def": 100,
+        "spd": 105
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.45,
+        "shaker_inox": 0.5625,
+        "shaker_barman": 0.72
+      },
+      "attackIds": [
+        "C39-A1",
+        "C39-A2",
+        "C39-A3",
+        "C39-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C40",
+      "name": "Floc Royal",
+      "baseBottleId": "B19",
+      "fusionBottleId": "B11",
+      "ingredientIds": [],
+      "stage": 1,
+      "evolvesFromId": "B19",
+      "rarityId": "legendaire",
+      "profileId": "terroir_raisin",
+      "roles": [
+        "Fusion",
+        "Puissance"
+      ],
+      "talent": {
+        "name": "Alliance des Terroirs",
+        "effect": "Entrée en combat : Degré +20 % 2 tours (+30 % avec Armagnac ou Jône)."
+      },
+      "stats": {
+        "hp": 190,
+        "atk": 140,
+        "def": 125,
+        "spd": 120
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.3,
+        "shaker_inox": 0.375,
+        "shaker_barman": 0.48
+      },
+      "attackIds": [
+        "C40-A1",
+        "C40-A2",
+        "C40-A3",
+        "C40-A4"
+      ],
+      "status": "complete"
+    },
+    {
+      "id": "C41",
+      "name": "Kir Normand",
+      "baseBottleId": "B20",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "creme_de_cassis"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B20",
+      "rarityId": "peu_commune",
+      "profileId": "bulles_soif",
+      "roles": [],
+      "talent": null,
+      "stats": {
+        "hp": 100,
+        "atk": 65,
+        "def": 65,
+        "spd": 75
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.75,
+        "shaker_inox": 0.9375,
+        "shaker_barman": 1.0
+      },
+      "attackIds": [],
+      "status": "incomplete"
+    },
+    {
+      "id": "C42",
+      "name": "Cidre Corsé",
+      "baseBottleId": "B20",
+      "fusionBottleId": null,
+      "ingredientIds": [
+        "calvados",
+        "sucre"
+      ],
+      "stage": 1,
+      "evolvesFromId": "B20",
+      "rarityId": "rare",
+      "profileId": "bulles_soif",
+      "roles": [
+        "Attaquant",
+        "Risque"
+      ],
+      "talent": {
+        "name": "Fermentation Sauvage",
+        "effect": "Survit à une attaque super efficace : +1 Dose de Fermentation (max 2, +15 % chacune à la prochaine attaque)."
+      },
+      "stats": {
+        "hp": 125,
+        "atk": 85,
+        "def": 80,
+        "spd": 90
+      },
+      "shakerSuccessRates": {
+        "shaker_base": 0.6,
+        "shaker_inox": 0.75,
+        "shaker_barman": 0.96
+      },
+      "attackIds": [
+        "C42-A1",
+        "C42-A2",
+        "C42-A3",
+        "C42-A4"
+      ],
+      "status": "complete"
+    }
+  ]
+}

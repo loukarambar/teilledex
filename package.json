@@ -1,0 +1,20 @@
+{
+  "name": "teilledex",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test \"core/**/*.test.ts\"",
+    "start": "npm run build && node serve.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "items": [
+    {
+      "id": "panier",
+      "name": "Panier",
+      "category": "caddie",
+      "captureMultiplier": 1.0,
+      "unique": false,
+      "obtain": "Professeur Alambic (×5 au départ)"
+    },
+    {
+      "id": "super_caddie",
+      "name": "Super Caddie",
+      "category": "caddie",
+      "captureMultiplier": 1.5,
+      "unique": false,
+      "obtain": "Victoire contre Chantal (Zone 1)"
+    },
+    {
+      "id": "hyper_caddie",
+      "name": "Hyper Caddie",
+      "category": "caddie",
+      "captureMultiplier": 2.0,
+      "unique": false,
+      "obtain": "Le Barman (Zone 3)"
+    },
+    {
+      "id": "chariot_dore",
+      "name": "Chariot Doré",
+      "category": "caddie",
+      "captureMultiplier": 100.0,
+      "unique": true,
+      "obtain": "Victoire contre Camomille (Zone 4), exemplaire unique"
+    },
+    {
+      "id": "shaker_base",
+      "name": "Shaker de base",
+      "category": "shaker",
+      "successMultiplier": 1.0,
+      "unique": false,
+      "obtain": "Professeur Alambic (départ)"
+    },
+    {
+      "id": "shaker_inox",
+      "name": "Shaker inox",
+      "category": "shaker",
+      "successMultiplier": 1.25,
+      "unique": false,
+      "obtain": "Victoire contre le Sommelier Édouard (Zone 2)"
+    },
+    {
+      "id": "shaker_barman",
+      "name": "Shaker du Barman",
+      "category": "shaker",
+      "successMultiplier": 1.6,
+      "unique": false,
+      "obtain": "Victoire contre Camomille (Zone 4)"
+    },
+    {
+      "id": "glacon",
+      "name": "Glaçon",
+      "category": "soin",
+      "effect": null,
+      "cures": [],
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "citron_vert_soin",
+      "name": "Citron vert (soin)",
+      "category": "soin",
+      "effect": "Soigne Langue Pâteuse",
+      "cures": [
+        "langue_pateuse"
+      ],
+      "obtain": null,
+      "status": "to_validate"
+    },
+    {
+      "id": "eau_gazeuse_soin",
+      "name": "Eau gazeuse (soin)",
+      "category": "soin",
+      "effect": "Soigne Éventé",
+      "cures": [
+        "evente"
+      ],
+      "obtain": null,
+      "status": "to_validate"
+    },
+    {
+      "id": "grand_verre_eau",
+      "name": "Grand Verre d'Eau",
+      "category": "soin",
+      "effect": "Soigne Gueule de Bois et Cerveau Gelé",
+      "cures": [
+        "gueule_de_bois",
+        "cerveau_gele"
+      ],
+      "obtain": null,
+      "status": "to_validate"
+    },
+    {
+      "id": "amer",
+      "name": "Amer",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "angostura",
+      "name": "Angostura",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "aperitif_a_l_orange",
+      "name": "Apéritif à l'orange",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "blanc_d_oeuf",
+      "name": "Blanc d'œuf",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "calvados",
+      "name": "Calvados",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "citron",
+      "name": "Citron",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "citron_vert",
+      "name": "Citron vert",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "cola",
+      "name": "Cola",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "creme",
+      "name": "Crème",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "creme_de_cassis",
+      "name": "Crème de cassis",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "eau",
+      "name": "Eau",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "eau_gazeuse",
+      "name": "Eau gazeuse",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "fruits",
+      "name": "Fruits",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "ginger_ale",
+      "name": "Ginger ale",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "ginger_beer",
+      "name": "Ginger beer",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "glace_pilee",
+      "name": "Glace pilée",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "grenadine",
+      "name": "Grenadine",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "jus_d_ananas",
+      "name": "Jus d'ananas",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "jus_d_orange",
+      "name": "Jus d'orange",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "jus_de_cranberry",
+      "name": "Jus de cranberry",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "jus_de_fruits",
+      "name": "Jus de fruits",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "jus_de_pamplemousse",
+      "name": "Jus de pamplemousse",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "lait_de_coco",
+      "name": "Lait de coco",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "limonade",
+      "name": "Limonade",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "menthe",
+      "name": "Menthe",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "sirop_d_orgeat",
+      "name": "Sirop d'orgeat",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "sirop_de_menthe",
+      "name": "Sirop de menthe",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "sirop_miel_gingembre",
+      "name": "Sirop miel-gingembre",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "soda",
+      "name": "Soda",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "sucre",
+      "name": "Sucre",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "sucre_de_canne",
+      "name": "Sucre de canne",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "tonic",
+      "name": "Tonic",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "triple_sec",
+      "name": "Triple sec",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "vermouth_rouge",
+      "name": "Vermouth rouge",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    },
+    {
+      "id": "zeste_d_orange",
+      "name": "Zeste d'orange",
+      "category": "ingredient",
+      "effect": "Évolution au Shaker",
+      "obtain": null,
+      "status": "tbd"
+    }
+  ]
+}

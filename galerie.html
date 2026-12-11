@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>TeilleDex – galerie des sprites</title>
+  <style>
+    body { margin: 0; background: #1b1420; color: #eee; font-family: system-ui, sans-serif; padding: 16px; }
+    h2 { font-weight: 600; margin: 16px 0 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+    figure { margin: 0; background: #f4ecd8; border-radius: 10px; padding: 6px; text-align: center; color: #222; }
+    canvas { width: 108px; height: 120px; }
+    figcaption { font-size: 11px; }
+  </style>
+</head>
+<body>
+  <h2>Bouteilles</h2><div class="grid" id="bottles"></div>
+  <h2>Cocktails</h2><div class="grid" id="cocktails"></div>
+  <h2>Objets</h2><div class="grid" id="items"></div>
+  <script type="module">
+    import { loadData, DB } from './src/data.js';
+    import { drawCreatureSprite } from './src/sprites.js';
+    import { drawItemArt } from './src/itemart.js';
+    await loadData();
+    const dpr = window.devicePixelRatio || 1;
+    for (const [list, el] of [[DB.bottles, 'bottles'], [DB.cocktails, 'cocktails']]) {
+      for (const sp of Object.values(list)) {
+        const fig = document.createElement('figure');
+        const c = document.createElement('canvas');
+        c.width = 108 * dpr; c.height = 120 * dpr;
+        const ctx = c.getContext('2d');
+        ctx.scale(dpr, dpr);
+        drawCreatureSprite(ctx, sp.id, 54, 112, 100);
+        fig.append(c, Object.assign(document.createElement('figcaption'), { textContent: `${sp.id} · ${sp.name}` }));
+        document.getElementById(el).append(fig);
+      }
+    }
+    // Objets du sac, objets clés et badges
+    const extras = [
+      { id: 'teilledex', name: 'TeilleDex' }, { id: 'carnet', name: 'Carnet des curiosités' },
+      ...Object.values(DB.zones).map((z) => ({ id: `badge_${z.badge}`, name: `Badge ${z.badge}`, badge: true })),
+    ];
+    for (const item of [...Object.values(DB.items), ...extras]) {
+      const fig = document.createElement('figure');
+      const c = document.createElement('canvas');
+      c.width = 108 * dpr; c.height = 120 * dpr;
+      const ctx = c.getContext('2d');
+      ctx.scale(dpr, dpr);
+      drawItemArt(ctx, item, 54, 58, 84);
+      fig.append(c, Object.assign(document.createElement('figcaption'), { textContent: item.name }));
+      document.getElementById('items').append(fig);
+    }
+  </script>
+</body>
+</html>

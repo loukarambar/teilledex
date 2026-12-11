@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "statuses": [
+    {
+      "id": "evente",
+      "name": "Éventé",
+      "pokemonEquivalent": "Brûlure",
+      "effect": "Perd 10 % de son Volume par tour ; Degré (ATQ) -30 %.",
+      "mechanics": {
+        "hpLossPerTurn": 0.1,
+        "atkMultiplier": 0.7
+      },
+      "causedBy": "Attaques brûlantes ou pétillantes (Tourbe Incandescente, Geyser de Podium…)",
+      "remedyItemIds": [
+        "eau_gazeuse_soin"
+      ],
+      "remedyNote": "Remède ajouté, à valider."
+    },
+    {
+      "id": "gueule_de_bois",
+      "name": "Gueule de Bois",
+      "pokemonEquivalent": "Poison",
+      "effect": "Dégâts croissants à chaque fin de tour.",
+      "mechanics": {
+        "escalatingDamagePerTurn": true
+      },
+      "causedBy": "Lendemain Difficile, Dépôt au Fond, Pomme Blette…",
+      "remedyItemIds": [
+        "grand_verre_eau"
+      ],
+      "remedyNote": null
+    },
+    {
+      "id": "cerveau_gele",
+      "name": "Cerveau Gelé",
+      "pokemonEquivalent": "Paralysie",
+      "effect": "Service ÷2 ; 25 % de chances de passer son tour.",
+      "mechanics": {
+        "spdMultiplier": 0.5,
+        "skipTurnChance": 0.25
+      },
+      "causedBy": "Cocktails frappés (Piña Colada, Mojito), Haleine Glaciale (Get 27)",
+      "remedyItemIds": [
+        "grand_verre_eau"
+      ],
+      "remedyNote": "Remède ajouté, à valider."
+    },
+    {
+      "id": "langue_pateuse",
+      "name": "Langue Pâteuse",
+      "pokemonEquivalent": "Confusion",
+      "effect": "1 chance sur 3 de se renverser toute seule.",
+      "mechanics": {
+        "selfHitChance": 0.3333
+      },
+      "causedBy": "Agave et Anis (Brouillard Anisé, Coup de Clochette…)",
+      "remedyItemIds": [
+        "citron_vert_soin"
+      ],
+      "remedyNote": "Remède ajouté, à valider."
+    },
+    {
+      "id": "coma_digestif",
+      "name": "Coma Digestif",
+      "pokemonEquivalent": "Sommeil",
+      "effect": "Endort 1 à 3 tours.",
+      "mechanics": {
+        "sleepTurnsMin": 1,
+        "sleepTurnsMax": 3
+      },
+      "causedBy": "Brandys lourds (Cognac, Armagnac), Vapeur du Kentucky…",
+      "remedyItemIds": [],
+      "remedyNote": "Attaque à base de café (ex. Arôme Torréfié, Espresso Martini)."
+    }
+  ]
+}

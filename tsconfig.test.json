@@ -1,0 +1,10 @@
+{
+  // Vérification de types des tests (exécutés directement par Node, sans compilation).
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": ["core/**/*.ts"],
+  "exclude": []
+}

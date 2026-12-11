@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "profiles": {
+    "profiles": [
+      {
+        "id": "bulles_soif",
+        "name": "Bulles & Soif",
+        "families": [
+          "Bière",
+          "Cidre",
+          "Vin effervescent"
+        ],
+        "beatsId": "sec_frappe",
+        "weakToId": "terroir_raisin",
+        "logic": "Les bulles diluent et noient l'alcool fort."
+      },
+      {
+        "id": "sec_frappe",
+        "name": "Sec & Frappe",
+        "families": [
+          "Eau-de-vie",
+          "Rhum",
+          "Agave"
+        ],
+        "beatsId": "sucre_anis",
+        "weakToId": "bulles_soif",
+        "logic": "Le shot pur tranche net dans le sirop trop collant."
+      },
+      {
+        "id": "sucre_anis",
+        "name": "Sucre & Anis",
+        "families": [
+          "Pastis",
+          "Liqueur"
+        ],
+        "beatsId": "fut_tourbe",
+        "weakToId": "sec_frappe",
+        "logic": "Le sucre et l'anis masquent la noblesse du bois."
+      },
+      {
+        "id": "fut_tourbe",
+        "name": "Fût & Tourbe",
+        "families": [
+          "Whisky",
+          "Brandy"
+        ],
+        "beatsId": "terroir_raisin",
+        "weakToId": "sucre_anis",
+        "logic": "La puissance du fût écrase le palais délicat du vin."
+      },
+      {
+        "id": "terroir_raisin",
+        "name": "Terroir & Raisin",
+        "families": [
+          "Vin",
+          "Vin de liqueur"
+        ],
+        "beatsId": "bulles_soif",
+        "weakToId": "fut_tourbe",
+        "logic": "Gastronomie et tanins remplacent la petite bière de soif."
+      }
+    ],
+    "multipliers": {
+      "bulles_soif": {
+        "bulles_soif": 1.0,
+        "sec_frappe": 1.5,
+        "sucre_anis": 1.0,
+        "fut_tourbe": 1.0,
+        "terroir_raisin": 0.5
+      },
+      "sec_frappe": {
+        "bulles_soif": 0.5,
+        "sec_frappe": 1.0,
+        "sucre_anis": 1.5,
+        "fut_tourbe": 1.0,
+        "terroir_raisin": 1.0
+      },
+      "sucre_anis": {
+        "bulles_soif": 1.0,
+        "sec_frappe": 0.5,
+        "sucre_anis": 1.0,
+        "fut_tourbe": 1.5,
+        "terroir_raisin": 1.0
+      },
+      "fut_tourbe": {
+        "bulles_soif": 1.0,
+        "sec_frappe": 1.0,
+        "sucre_anis": 0.5,
+        "fut_tourbe": 1.0,
+        "terroir_raisin": 1.5
+      },
+      "terroir_raisin": {
+        "bulles_soif": 1.5,
+        "sec_frappe": 1.0,
+        "sucre_anis": 1.0,
+        "fut_tourbe": 0.5,
+        "terroir_raisin": 1.0
+      }
+    },
+    "multipliersNote": "multipliers[attaquant][défenseur]"
+  }
+}

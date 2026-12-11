@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "source": "TeilleDex_v4 (Google Sheets)",
+    "generatedOn": "2026-11-05",
+    "schemaVersion": 1
+  },
+  "config": {
+    "gameTitle": "TeilleDex",
+    "teamSize": 6,
+    "starters": [
+      "B15",
+      "B02",
+      "B13"
+    ],
+    "statLabels": {
+      "hp": "Volume (PV)",
+      "atk": "Degré (ATQ)",
+      "def": "Glaçon (DEF)",
+      "spd": "Service (VIT)"
+    },
+    "rarities": [
+      {
+        "id": "commune",
+        "name": "Commune",
+        "order": 1,
+        "baseCaptureRate": 0.6,
+        "shakerSuccessRate": 0.9,
+        "stats": {
+          "hp": 80,
+          "atk": 50,
+          "def": 50,
+          "spd": 60
+        }
+      },
+      {
+        "id": "peu_commune",
+        "name": "Peu commune",
+        "order": 2,
+        "baseCaptureRate": 0.4,
+        "shakerSuccessRate": 0.75,
+        "stats": {
+          "hp": 100,
+          "atk": 65,
+          "def": 65,
+          "spd": 75
+        }
+      },
+      {
+        "id": "rare",
+        "name": "Rare",
+        "order": 3,
+        "baseCaptureRate": 0.2,
+        "shakerSuccessRate": 0.6,
+        "stats": {
+          "hp": 125,
+          "atk": 85,
+          "def": 80,
+          "spd": 90
+        }
+      },
+      {
+        "id": "epique",
+        "name": "Épique",
+        "order": 4,
+        "baseCaptureRate": 0.08,
+        "shakerSuccessRate": 0.45,
+        "stats": {
+          "hp": 150,
+          "atk": 110,
+          "def": 100,
+          "spd": 105
+        }
+      },
+      {
+        "id": "legendaire",
+        "name": "Légendaire",
+        "order": 5,
+        "baseCaptureRate": 0.02,
+        "shakerSuccessRate": 0.3,
+        "stats": {
+          "hp": 190,
+          "atk": 140,
+          "def": 125,
+          "spd": 120
+        }
+      }
+    ],
+    "combat": {
+      "typeMultipliers": {
+        "superEffective": 1.5,
+        "notVeryEffective": 0.5,
+        "neutral": 1.0
+      },
+      "damageFormula": "damage = power * (atk / def) / 2 * profileMultiplier",
+      "damageFormulaStatus": "reconstituée, à valider"
+    },
+    "formulas": {
+      "capture": "chance = min(1, rarity.baseCaptureRate * caddie.captureMultiplier)",
+      "evolution": "success = min(1, rarity.shakerSuccessRate * shaker.successMultiplier)"
+    },
+    "notes": [
+      "Le sprite/modèle est en 2D (décision : 3D abandonnée).",
+      "Pas encore définis : niveaux/XP, catégories physique/spéciale, combats doubles, monnaie, sauvegarde."
+    ]
+  }
+}

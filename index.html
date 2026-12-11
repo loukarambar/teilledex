@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TeilleDex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0d0a0e; color: #cbbfae; font-family: Inter, -apple-system, system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+    #stage { position: relative; width: min(960px, 100vw); aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden; background: #000; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+    #stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #game3d { visibility: hidden; }
+    p { margin: 0; font-size: 12px; opacity: .55; letter-spacing: .02em; text-align: center; padding: 0 12px; }
+    /* Commandes tactiles : visibles seulement sur écran tactile */
+    #pad { display: none; width: min(960px, 100vw); justify-content: space-between; align-items: center; padding: 6px 16px 10px; box-sizing: border-box; user-select: none; -webkit-user-select: none; touch-action: none; }
+    @media (pointer: coarse) { #pad { display: flex; } body { justify-content: flex-start; padding-top: 8px; } p.keys { display: none; } }
+    #pad button { font: 700 15px Inter, sans-serif; color: #f3ead8; background: rgba(40,30,36,.9); border: 1px solid rgba(217,181,106,.55); border-radius: 50%; width: 58px; height: 58px; touch-action: none; -webkit-tap-highlight-color: transparent; }
+    #pad button.on { background: rgba(217,181,106,.45); }
+    #pad .dpad { display: grid; grid-template-columns: repeat(3, 56px); grid-template-rows: repeat(3, 56px); gap: 2px; }
+    #pad .dpad button { border-radius: 10px; width: 56px; height: 56px; }
+    #pad .acts { display: grid; grid-template-columns: 62px 62px; grid-template-rows: 62px 38px; gap: 8px; align-items: center; justify-items: center; }
+    #pad .acts .a { background: rgba(120,60,30,.9); width: 62px; height: 62px; }
+    #pad .acts .small { width: 60px; height: 32px; border-radius: 16px; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game3d"></canvas>
+    <canvas id="game" width="320" height="240"></canvas>
+  </div>
+  <div id="pad" aria-label="Commandes tactiles">
+    <div class="dpad">
+      <span></span><button data-key="up" aria-label="Haut">▲</button><span></span>
+      <button data-key="left" aria-label="Gauche">◀</button><span></span><button data-key="right" aria-label="Droite">▶</button>
+      <span></span><button data-key="down" aria-label="Bas">▼</button><span></span>
+    </div>
+    <div class="acts">
+      <button data-key="back" aria-label="Retour ou menu">B</button><button class="a" data-key="ok" aria-label="Valider">A</button>
+      <button class="small" data-key="fast" aria-label="Combats accélérés">×2</button><button class="small" data-key="mute" aria-label="Couper le son">Son</button>
+    </div>
+  </div>
+  <p class="keys">Flèches / ZQSD : bouger · Entrée : valider · Échap : retour · V : 2D / 3D · F : combats ×2 · M : tout le son · N : musiques</p>
+  <!-- Le cœur (build/core, compilé depuis core/ par `npm run build`) importe zustand/vanilla. -->
+  <script type="importmap">{ "imports": { "zustand/vanilla": "./node_modules/zustand/esm/vanilla.mjs", "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
