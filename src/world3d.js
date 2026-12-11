@@ -124,13 +124,16 @@ export class World3D {
     relief.repeat.set(Cn / 2.5, R / 2.5); relief.needsUpdate = true;
     const ground = new THREE.Mesh(new THREE.PlaneGeometry(Cn, R), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.92, normalMap: relief, normalScale: new THREE.Vector2(0.55, 0.55) }));
     ground.rotation.x = -Math.PI / 2; ground.position.set(Cn / 2, 0, R / 2); ground.receiveShadow = true;
-    const outsideCol = map.dark ? '#1a1214' : map.outdoor ? '#2f5a2c' : '#1e1a1e';
+    const shellCol = map.outdoor ? null : roomColor(map);
+    const outsideCol = map.outdoor ? '#2f5a2c' : '#' + shellCol.clone().multiplyScalar(map.dark ? 0.18 : 0.32).getHexString();
     const outside = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshStandardMaterial({ color: outsideCol, roughness: 1 }));
     outside.rotation.x = -Math.PI / 2; outside.position.set(Cn / 2, -0.02, R / 2); outside.receiveShadow = true;
     g.add(ground, outside);
-    this.scene.background = new THREE.Color(outsideCol);
+    this.scene.background = new THREE.Color(outsideCol).multiplyScalar(0.6);
+    // Intérieur : une vraie pièce autour de la carte (murs hauts au fond, murs bas sur les côtés)
+    if (!map.outdoor) g.add(roomShell(map, R, Cn, shellCol));
     // Brume de profondeur : le lointain s'estompe au lieu de s'arrêter net
-    this.scene.fog = map.outdoor ? new THREE.Fog('#a9b8a4', 20, 46) : map.dark ? new THREE.Fog('#0c080a', 11, 28) : new THREE.Fog('#1e1a1e', 16, 40);
+    this.scene.fog = map.outdoor ? new THREE.Fog('#a9b8a4', 20, 46) : map.dark ? new THREE.Fog('#0c080a', 11, 28) : new THREE.Fog(new THREE.Color(outsideCol).multiplyScalar(0.8), 18, 44);
 
     // Murs, arbres, décors
     const byModel = new Map();
@@ -481,6 +484,55 @@ function floorUnder(map, x, y) {
 }
 
 const tileTexCache = new Map();
+/** Tuile de mur dominante sur le bord haut de la carte : elle donne la matière et la couleur de la pièce. */
+function roomWallChar(map) {
+  const count = {};
+  for (const c of map.rows[0]) if (WALLS[c] != null || (SOLID.has(c) && c !== '~')) count[c] = (count[c] ?? 0) + 1;
+  return Object.entries(count).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 'W';
+}
+function roomColor(map) { return new THREE.Color(COLORS[roomWallChar(map)] ?? '#4a3f3a'); }
+
+/**
+ * Coque de pièce autour d'une carte intérieure : soubassement texturé comme les murs de la carte,
+ * corniche, puis mur haut plus sombre avec pilastres, qui remplit le fond au lieu d'un vide noir.
+ */
+function roomShell(map, R, Cn, base) {
+  const grp = new THREE.Group();
+  const wc = roomWallChar(map);
+  const lowH = 2.0, highH = 8;
+  const tiled = (rx, ry) => { const t = tileTexture(map, wc, 0, 0).clone(); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); t.needsUpdate = true; return t; };
+  const lowMat = (rx) => new THREE.MeshStandardMaterial({ map: tiled(rx, lowH), color: new THREE.Color(0xffffff).multiplyScalar(map.dark ? 0.55 : 0.82), roughness: 0.9 });
+  const box = (w, h, d, x, y, z, mat) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); m.receiveShadow = true; grp.add(m); return m; };
+  const W2 = Cn + 2;
+  // Fond (nord) : soubassement, corniche, mur haut
+  box(W2, lowH, 0.6, Cn / 2, lowH / 2, -0.3, lowMat(W2));
+  const dark = base.clone().multiplyScalar(map.dark ? 0.16 : 0.3);
+  box(W2, 0.14, 0.9, Cn / 2, lowH + 0.07, -0.25, new THREE.MeshStandardMaterial({ color: dark, roughness: 0.6 }));
+  box(W2, highH, 0.6, Cn / 2, lowH + 0.14 + highH / 2, -0.5, new THREE.MeshStandardMaterial({ map: upperWallTexture(base, map.dark, W2), roughness: 0.95 }));
+  // Côtés : murs bas (la caméra les voit de biais, ils ne cachent jamais le joueur)
+  for (const x of [-0.3, Cn + 0.3]) box(0.6, lowH, R + 0.6, x, lowH / 2, R / 2 - 0.3, lowMat(R + 0.6));
+  grp.traverse((m) => { if (m.isMesh) m.castShadow = false; });
+  return grp;
+}
+
+/** Mur haut : dégradé sombre vers le haut et pilastres réguliers. */
+function upperWallTexture(base, dark, width) {
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 256;
+  const g = cv.getContext('2d');
+  const c = (k) => '#' + base.clone().multiplyScalar(k).getHexString();
+  const lg = g.createLinearGradient(0, 256, 0, 0);
+  lg.addColorStop(0, c(dark ? 0.3 : 0.55)); lg.addColorStop(1, c(dark ? 0.06 : 0.16));
+  g.fillStyle = lg; g.fillRect(0, 0, 512, 256);
+  const n = Math.max(2, Math.round(width / 5));
+  for (let i = 0; i < n; i++) {
+    const x = ((i + 0.5) / n) * 512;
+    g.fillStyle = 'rgba(0,0,0,.22)'; g.fillRect(x - 7, 0, 14, 256);
+    g.fillStyle = 'rgba(255,255,255,.05)'; g.fillRect(x - 7, 0, 2, 256);
+  }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+
 function tileTexture(map, c, x, y) {
   const key = `${c}|${map.dark ? 1 : 0}`;
   if (tileTexCache.has(key)) return tileTexCache.get(key);

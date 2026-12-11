@@ -379,3 +379,11 @@ Toute l'interface suit un kit maquetté dans Figma (fichier « TeilleDex — UI 
 Côté code, les jetons sont dans `C` (`src/ui.js`, mêmes noms que les variables Figma) et les briques communes sont
 `glass` (panneau HUD), `box` (carte), `selection`, `chip`, `bar`, `hpBar`, `keycap` / `keyHints` (légendes de touches).
 Un seul thème sombre partout ; l'or est réservé à la sélection et aux titres.
+
+## 3D : verre et décors intérieurs
+
+- **Bouteilles en combat** (`src/battle3d.js`, `upgradeMaterial`) : verre à transmission (réfraction, teinte du verre),
+  reflets ajoutés par une couche additive (Fresnel + traits de lumière), liquide qui ondule et penche quand la bouteille
+  bouge (ressort amorti). Les alcools limpides ne dessinent pas de liquide : le verre réfracte le décor.
+- **Lieux intérieurs** (`src/world3d.js`, `roomShell`) : une pièce entoure la carte (soubassement avec la tuile de mur de
+  la carte, corniche, mur haut à pilastres) ; plus de vide noir au-delà des bords.

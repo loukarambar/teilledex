@@ -236,12 +236,13 @@ function buildBottle(id) {
     body.castShadow = true; g.add(body);
   } else {
     const fill = spec.fill ?? 0.8;
-    const liquid = new THREE.Mesh(lathe(closedProfile(p, 0.012, fill)), new THREE.MeshPhysicalMaterial({
+    const liquid = new THREE.Mesh(lathe(closedProfile(p, 0.022, fill)), new THREE.MeshPhysicalMaterial({
       color: spec.liquid ?? '#d8a22a', roughness: 0.15, transparent: true, opacity: spec.clearLiquid ? 0.35 : 0.85,
     }));
     liquid.castShadow = true;
+    liquid.name = spec.clearLiquid ? 'liquid_clear' : 'liquid';
     const glass = new THREE.Mesh(lathe(closedProfile(p)), glassMaterial(spec.glass ?? '#e8eef0', 0.25 + (spec.tint ?? 0.1)));
-    glass.renderOrder = 2;
+    glass.renderOrder = 2; glass.name = 'glass';
     g.add(liquid, glass);
   }
   for (const lb of spec.labels ?? []) g.add(labelBand(p, lb));
@@ -290,6 +291,7 @@ function buildCocktail(id) {
     : gl.ceramic ? new THREE.MeshStandardMaterial({ color: '#b8956a', roughness: 0.6 }) : glassMaterial('#eef6f8', 0.22);
   const glass = new THREE.Mesh(lathe(bowl), glassMat);
   glass.renderOrder = 2; glass.castShadow = true;
+  if (!gl.copper && !gl.ceramic) glass.name = 'glass';
   g.add(glass);
   if (gl.stem) {
     const glassSolid = glassMaterial('#eef6f8', 0.4);
@@ -304,6 +306,7 @@ function buildCocktail(id) {
   const liq = new THREE.Mesh(lathe(closedProfile(p, 0.01, level)), new THREE.MeshPhysicalMaterial({
     color: spec.c, roughness: 0.2, transparent: true, opacity: 0.55 + (spec.cloudy ?? 0) * 0.4,
   }));
+  liq.name = 'liquid';
   g.add(liq);
   if (spec.foam) {
     const foam = new THREE.Mesh(new THREE.CylinderGeometry(widthAt(p, level) - 0.01, widthAt(p, level) - 0.01, 0.05, 20), new THREE.MeshStandardMaterial({ color: spec.foam, roughness: 0.9 }));
@@ -315,6 +318,7 @@ function buildCocktail(id) {
     for (let i = 0; i < n; i++) {
       const s = spec.ice === 'big' ? widthAt(p, level) * 1.1 : 0.08;
       const cube = new THREE.Mesh(new THREE.BoxGeometry(s, s, s), iceM);
+      cube.name = 'ice';
       const a = i * 2.1;
       cube.position.set(Math.cos(a) * (n > 1 ? 0.05 : 0), level - s * 0.3, Math.sin(a) * (n > 1 ? 0.05 : 0));
       cube.rotation.set(a, a * 0.7, 0);

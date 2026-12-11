@@ -143,14 +143,25 @@ export class Battle3D {
     const holder = new THREE.Group();
     const model = buildCreature(creature.speciesId);
     const mats = [];
+    const sloshMats = [];
     model.traverse((m) => {
       if (!m.isMesh) return;
-      m.material = m.material.clone();
+      m.material = upgradeMaterial(m, sloshMats);
       m.material.userData = { opacity: m.material.opacity, color: m.material.color.clone(), transparent: m.material.transparent };
       if (!m.material.emissive) m.material.emissive = new THREE.Color(0);
       m.castShadow = true;
       mats.push(m.material);
     });
+    // Reflets de verre : liseré lumineux sur les bords et deux traits de lumière verticaux
+    const overlays = [];
+    const glassMeshes = [];
+    model.traverse((m) => { if (m.isMesh && m.name === 'glass') glassMeshes.push(m); });
+    for (const m of glassMeshes) {
+      const u = { uAlpha: { value: 1 } };
+      const sheen = new THREE.Mesh(m.geometry, glassSheenMaterial(u));
+      sheen.scale.setScalar(1.004); sheen.renderOrder = 5; sheen.name = 'sheen';
+      m.add(sheen); overlays.push(u);
+    }
     model.scale.multiplyScalar(a.hW);
     holder.add(model); pivot.add(holder); group.add(pivot);
     group.position.copy(a.pos).setY(0.07);
@@ -161,7 +172,7 @@ export class Battle3D {
       group.add(halo);
     }
     this.scene.add(group);
-    this.objs[side] = { key, group, pivot, holder, mats, halo };
+    this.objs[side] = { key, group, pivot, holder, mats, halo, overlays, slosh: { mats: sloshMats, x: 0, y: 0, vx: 0, vy: 0, px: 0, py: 0 } };
     return this.objs[side];
   }
 
@@ -195,6 +206,17 @@ export class Battle3D {
         o.pivot.scale.set(v.scale * v.sx, v.scale * v.sy, v.scale);
         o.group.visible = v.scale > 0.01 && v.alpha > 0;
       }
+      // Liquide qui bouge : ressort amorti excité par les mouvements de la bouteille
+      const sl = o.slosh;
+      if (sl.mats.length) {
+        const mx = s.faint ? 0 : v.dx, my = s.faint ? 0 : v.dy + bob;
+        sl.vx += ((mx - sl.px) * 0.012) - sl.x * 0.09 - sl.vx * 0.12;
+        sl.vy += ((my - sl.py) * 0.006) - sl.y * 0.09 - sl.vy * 0.12;
+        sl.px = mx; sl.py = my;
+        sl.x = Math.max(-0.35, Math.min(0.35, sl.x + sl.vx)); sl.y = Math.max(-0.25, Math.min(0.25, sl.y + sl.vy));
+        const idle = Math.sin(t / 520 + (side === 'foe' ? 1.7 : 0)) * 0.035;
+        for (const u of sl.mats) { u.uTilt.value.set(sl.x + idle - (s.faint ? s.faint.rot * 0.6 : v.rot * 0.6), sl.y + Math.cos(t / 610) * 0.02); u.uTime.value = t / 1000; }
+      }
       const tint = { ice: '#4ab8ff', poison: '#8a3ad8', burn: '#ff5a1a', gloom: '#000000' }[v.tint];
       for (const m of o.mats) {
         const ud = m.userData;
@@ -208,6 +230,7 @@ export class Battle3D {
         else if (tint && v.tint !== 'gloom') { m.emissive.set(tint); m.emissiveIntensity = 0.45; }
         else m.emissiveIntensity = 0;
       }
+      for (const u of o.overlays) u.uAlpha.value = v.alpha * (1 - grey * 0.7);
       if (o.halo) o.halo.material.opacity = Math.min(1, 0.35 + v.glow * 0.3);
     }
     // Lumières vivantes : bougies qui vacillent, projecteurs de boîte de nuit
@@ -221,6 +244,69 @@ export class Battle3D {
     this.camera.lookAt(this.camLook.x + sway, this.camLook.y, this.camLook.z);
     if (this.fx) this.fx.render(); else this.renderer.render(this.scene, this.camera);
   }
+}
+
+/**
+ * Matériaux de combat : verre à transmission (réfraction, reflets), liquide opaque qui ondule.
+ * Le liquide reste visible à travers le verre (la transmission ne montre que les objets opaques).
+ */
+function upgradeMaterial(mesh, sloshMats) {
+  const src = mesh.material;
+  if (mesh.name === 'glass') {
+    const tint = src.color.clone();
+    return new THREE.MeshPhysicalMaterial({
+      color: tint.clone().lerp(new THREE.Color('#ffffff'), 0.55), transmission: 1, thickness: 0.08, ior: 1.5,
+      roughness: 0.03, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.02, specularIntensity: 1,
+      attenuationColor: tint, attenuationDistance: 0.45 / Math.max(0.15, src.opacity), envMapIntensity: 1.6,
+      side: THREE.FrontSide, transparent: false,
+    });
+  }
+  if (mesh.name === 'ice') return new THREE.MeshPhysicalMaterial({ color: '#e4f4ff', roughness: 0.04, clearcoat: 1, sheen: 0.4, sheenColor: '#ffffff' });
+  // Alcool limpide : on ne le dessine pas, le verre réfracte le décor (lecture « liquide clair »)
+  if (mesh.name === 'liquid_clear') { const m = src.clone(); m.visible = false; return m; }
+  if (mesh.name === 'liquid') {
+    const clear = false;
+    const mat = new THREE.MeshPhysicalMaterial({
+      color: clear ? new THREE.Color(src.color).lerp(new THREE.Color('#dfeaf0'), 0.6) : src.color,
+      roughness: 0.06, clearcoat: 1, clearcoatRoughness: 0.05, sheen: clear ? 0.6 : 0.25, sheenColor: '#ffffff',
+      envMapIntensity: 1.3, transparent: false,
+    });
+    mesh.geometry.computeBoundingBox();
+    const top = mesh.geometry.boundingBox.max.y;
+    const u = { uTilt: { value: new THREE.Vector2() }, uTop: { value: top }, uTime: { value: 0 } };
+    mat.onBeforeCompile = (sh) => {
+      Object.assign(sh.uniforms, u);
+      sh.vertexShader = sh.vertexShader
+        .replace('#include <common>', '#include <common>\nuniform vec2 uTilt; uniform float uTop; uniform float uTime;')
+        .replace('#include <begin_vertex>', `#include <begin_vertex>
+          float surf = smoothstep(uTop - 0.06, uTop, transformed.y);
+          transformed.y += surf * (transformed.x * uTilt.x * 1.6 + transformed.z * uTilt.y * 1.6
+            + sin(transformed.x * 40.0 + uTime * 3.0) * 0.004 + sin(transformed.z * 36.0 - uTime * 2.4) * 0.003);`);
+    };
+    mat.customProgramCacheKey = () => 'liquid-slosh';
+    sloshMats.push(u);
+    return mat;
+  }
+  return src.clone();
+}
+
+/** Couche additive posée sur le verre : effet de Fresnel + reflets de fenêtre (lecture « verre » immédiate). */
+function glassSheenMaterial(u) {
+  return new THREE.ShaderMaterial({
+    uniforms: u, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.FrontSide,
+    vertexShader: `varying vec3 vN; varying vec3 vV;
+      void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform float uAlpha; varying vec3 vN; varying vec3 vV;
+      void main() {
+        vec3 n = normalize(vN);
+        float f = pow(1.0 - clamp(abs(dot(n, vV)), 0.0, 1.0), 2.6);
+        float s1 = smoothstep(-0.62, -0.5, n.x) * (1.0 - smoothstep(-0.42, -0.3, n.x));
+        float s2 = smoothstep(0.52, 0.58, n.x) * (1.0 - smoothstep(0.62, 0.68, n.x));
+        float top = smoothstep(0.35, 0.8, n.y);
+        float a = f * 0.55 + s1 * 0.5 + s2 * 0.22 + top * 0.25;
+        gl_FragColor = vec4(vec3(1.0, 0.98, 0.94) * a * uAlpha, 1.0);
+      }`,
+  });
 }
 
 function skyTexture([top, mid, bottom]) {
